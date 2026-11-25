@@ -10,10 +10,7 @@ module.exports = function ( grunt ) {
 			options: {
 				cache: true
 			},
-			all: [
-				'**/*.{js,json}',
-				'!{vendor,node_modules}/**'
-			]
+			all: [ '.' ]
 		}
 	} );
 	grunt.registerTask( 'test', [ 'eslint', 'banana' ] );
