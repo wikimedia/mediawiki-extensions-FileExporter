@@ -1,8 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
-	"fileexporter": "EsportaFile"
+	"fileexporter": "EsportaFile",
+	"fileexporter-desc": "Esportasion fàsiłe de file verso n'altra wiki",
+	"fileexporter-text": "Esporta el file",
+	"fileexporter-to-wikimedia-commons": "Esporta su Wikimedia Commons",
+	"tag-fileimporter-remote": "Canbià da FileImporter",
+	"tag-fileimporter-remote-description": "Canbiamenti fati da l'estension [[mw:Extension:FileImporter|FileImporter]] dopo aver inportà co sucesso un file da sta wiki."
 }
