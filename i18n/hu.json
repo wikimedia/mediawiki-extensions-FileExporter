@@ -2,11 +2,14 @@
 	"@metadata": {
 		"authors": [
 			"Bencemac",
+			"Dj",
 			"Tacsipacsi"
 		]
 	},
 	"fileexporter": "Fájlexportáló",
 	"fileexporter-desc": "Fájlok egyszerű exportálása egy másik wikibe",
 	"fileexporter-text": "Fájl exportálása",
-	"fileexporter-to-wikimedia-commons": "Exportálás a Wikimédia Commonsba"
+	"fileexporter-to-wikimedia-commons": "Exportálás a Wikimédia Commonsba",
+	"tag-fileimporter-remote": "A FileImporter módosította",
+	"tag-fileimporter-remote-description": "A [[mw:Extension:FileImporter|FileImporter]] kiterjesztés által végzett szerkesztések, miután sikeresen importált egy fájlt erről a wikiről."
 }
