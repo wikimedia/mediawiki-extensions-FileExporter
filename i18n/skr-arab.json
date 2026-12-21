@@ -1,8 +1,14 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"fileexporter-text": "فائل برآمد کرو"
+	"fileexporter": "فائل برآمد کنندہ",
+	"fileexporter-desc": "ٻئے وکی تے فائلاں سوکھے طریقے نال برآمد کرݨ",
+	"fileexporter-text": "فائل برآمد کرو",
+	"fileexporter-to-wikimedia-commons": "Wikimedia Commons تے برآمد کرو",
+	"tag-fileimporter-remote": "FileImporter نال بدلیا ڳیا",
+	"tag-fileimporter-remote-description": "ایں وکی توں فائل کامیابی نال درآمد کرݨ دے بعد [[mw:Extension:FileImporter|FileImporter]] ایکسٹینشن نال کیتیاں ڳئیاں ترمیماں۔"
 }
